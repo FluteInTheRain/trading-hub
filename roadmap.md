@@ -25,16 +25,9 @@ Thứ tự này là đề xuất ban đầu, có thể đổi và ghi ADR khi đ
 
 ## Milestone P1 (chi tiết sẽ viết sau bước phân tích nghiệp vụ)
 
-- [ ] M0: dựng khung repo `matching-engine`, CI
-- [ ] M1: kiểu dữ liệu Order, Trade, OrderBook
-- [ ] M2: khớp lệnh Limit theo Price-Time Priority
-- [ ] M3: Partial Fill, Cancel, vòng đời lệnh
-- [ ] M4: REST API và hiển thị book, best bid/ask, depth
-- [ ] M5: concurrency, benchmark, Docker
+M0 dựng khung repo `matching-engine` và CI; M1 kiểu dữ liệu Order, Trade, OrderBook; M2 khớp lệnh Limit theo Price-Time Priority; M3 Partial Fill, Cancel, vòng đời lệnh; M4 REST API và hiển thị book, best bid/ask, depth; M5 concurrency, benchmark, Docker.
 
 ## Tiến độ
 
-| Project | Trạng thái |
-|---|---|
-| Hub | Đang dựng |
-| P1 | Chưa bắt đầu |
+Theo dõi ở GitHub Project "Trading Platform": https://github.com/users/FluteInTheRain/projects/1
+(Trường: Status, Project, Stage, ADR.) File này chỉ giữ thứ tự và phụ thuộc, không giữ trạng thái.
