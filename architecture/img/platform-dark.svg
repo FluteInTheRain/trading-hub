@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 366" width="900" height="366" role="img" aria-label="Sáu project và mỗi project phụ thuộc vào gì. Matching Engine đã xong và cấp dữ liệu cho Market Data, Paper Trading và Backtesting. Market Data là bước tiếp theo. Paper Trading cấp dữ liệu cho FIX Gateway và Risk và Observability." font-family="'Noto Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="20" y="170" width="150" height="76" rx="8" fill="#1E1A14" stroke="#A39A8C" stroke-width="1.8"/>
+<text x="32" y="189" font-size="12" font-weight="700" fill="#A39A8C" text-anchor="start">P1</text>
+<text x="32" y="206" font-size="14" font-weight="700" fill="#EFECE5" text-anchor="start">Matching Engine</text>
+<text x="32" y="238" font-size="12" font-weight="400" fill="#A39A8C" text-anchor="start">Go · đã xong</text>
+<rect x="215" y="60" width="150" height="76" rx="8" fill="#362520" stroke="#E2685A" stroke-width="1.8"/>
+<text x="227" y="79" font-size="12" font-weight="700" fill="#E2685A" text-anchor="start">P2</text>
+<text x="227" y="96" font-size="14" font-weight="700" fill="#EFECE5" text-anchor="start">Market Data</text>
+<text x="227" y="128" font-size="12" font-weight="400" fill="#A39A8C" text-anchor="start">Go · tiếp theo</text>
+<rect x="215" y="278" width="150" height="76" rx="8" fill="#1E1A14" stroke="#A39A8C" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="227" y="297" font-size="12" font-weight="700" fill="#A39A8C" text-anchor="start">P4</text>
+<text x="227" y="314" font-size="14" font-weight="700" fill="#EFECE5" text-anchor="start">Backtesting</text>
+<text x="227" y="346" font-size="12" font-weight="400" fill="#A39A8C" text-anchor="start">Python · chưa làm</text>
+<rect x="395" y="170" width="150" height="76" rx="8" fill="#1E1A14" stroke="#A39A8C" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="407" y="189" font-size="12" font-weight="700" fill="#A39A8C" text-anchor="start">P3</text>
+<text x="407" y="206" font-size="14" font-weight="700" fill="#EFECE5" text-anchor="start">Paper Trading</text>
+<text x="407" y="238" font-size="12" font-weight="400" fill="#A39A8C" text-anchor="start">Go · chưa làm</text>
+<rect x="580" y="170" width="120" height="76" rx="8" fill="#1E1A14" stroke="#A39A8C" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="592" y="189" font-size="12" font-weight="700" fill="#A39A8C" text-anchor="start">P5</text>
+<text x="592" y="206" font-size="14" font-weight="700" fill="#EFECE5" text-anchor="start">FIX Gateway</text>
+<text x="592" y="238" font-size="12" font-weight="400" fill="#A39A8C" text-anchor="start">Go · chưa làm</text>
+<rect x="730" y="170" width="150" height="76" rx="8" fill="#1E1A14" stroke="#A39A8C" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="742" y="189" font-size="12" font-weight="700" fill="#A39A8C" text-anchor="start">P6</text>
+<text x="742" y="206" font-size="14" font-weight="700" fill="#EFECE5" text-anchor="start">Risk và</text>
+<text x="742" y="222" font-size="14" font-weight="700" fill="#EFECE5" text-anchor="start">Observability</text>
+<text x="742" y="238" font-size="12" font-weight="400" fill="#A39A8C" text-anchor="start">Go · chưa làm</text>
+<path d="M 95 170 L 95 96 L 208.0 96.0" fill="none" stroke="#A39A8C" stroke-width="1.5"/>
+<polygon points="215,96 206.9,99.9 206.9,92.1" fill="#A39A8C"/>
+<path d="M 170 206 L 388.0 206.0" fill="none" stroke="#A39A8C" stroke-width="1.5"/>
+<polygon points="395,206 386.9,209.9 386.9,202.1" fill="#A39A8C"/>
+<path d="M 365 96 L 470 96 L 470.0 163.0" fill="none" stroke="#A39A8C" stroke-width="1.5"/>
+<polygon points="470,170 466.1,161.9 473.9,161.9" fill="#A39A8C"/>
+<path d="M 95 246 L 95 314 L 208.0 314.0" fill="none" stroke="#A39A8C" stroke-width="1.5"/>
+<polygon points="215,314 206.9,317.9 206.9,310.1" fill="#A39A8C"/>
+<path d="M 290 136 L 290.0 271.0" fill="none" stroke="#A39A8C" stroke-width="1.5"/>
+<polygon points="290,278 286.1,269.9 293.9,269.9" fill="#A39A8C"/>
+<path d="M 545 206 L 573.0 206.0" fill="none" stroke="#A39A8C" stroke-width="1.5"/>
+<polygon points="580,206 571.9,209.9 571.9,202.1" fill="#A39A8C"/>
+<path d="M 470 246 L 470 280 L 805 280 L 805.0 253.0" fill="none" stroke="#A39A8C" stroke-width="1.5"/>
+<polygon points="805,246 808.9,254.1 801.1,254.1" fill="#A39A8C"/>
+<path d="M 700 206 L 723.0 206.0" fill="none" stroke="#A39A8C" stroke-width="1.5"/>
+<polygon points="730,206 721.9,209.9 721.9,202.1" fill="#A39A8C"/>
+<text x="102" y="86" font-size="12" font-weight="400" fill="#A39A8C" text-anchor="start">hợp đồng sự kiện</text>
+<text x="300" y="199" font-size="12" font-weight="400" fill="#A39A8C" text-anchor="start">lệnh, giao dịch</text>
+<text x="300" y="262" font-size="12" font-weight="400" fill="#A39A8C" text-anchor="start">lịch sử để phát lại</text>
+<text x="482" y="274" font-size="12" font-weight="400" fill="#A39A8C" text-anchor="start">giới hạn rủi ro cần luồng lệnh</text>
+<text x="20" y="24" font-size="13" font-weight="400" fill="#A39A8C" text-anchor="start">Thứ tự xây theo mũi tên. Viền liền: đã xong. Màu đỏ: tiếp theo. Viền đứt: chưa làm.</text>
+</svg>
